@@ -52,7 +52,7 @@ To setup Gazebo, Isaac Sim or O3DE in the cloud, refer to this helpful [cloud si
 
 Simulation projects showcasing simulation interfaces for three simulators:
 - [Gazebo](https://github.com/iche033/simple_warehouse)
-- [Isaac Sim]
+- [Isaac Sim Demo Asset download] (https://download.isaacsim.omniverse.nvidia.com/demos/isaacsim-demos-opensource.zip)
 - [O3DE](https://github.com/RobotecAI/SimulationInterfacesDemo)
 
 ## World
