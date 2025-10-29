@@ -29,7 +29,7 @@ The goal of this script is to demonstrate how to use the standardized simulation
 ### Running the script
 
 Run the simulator (Gazebo, Isaac Sim, or O3DE) and make sure the simulation interfaces are properly installed and sourced. 
-Next, set the `DEMO_ASSET_PATH` env variable to point the root of the asset folder. 
+Next, set the `DEMO_ASSET_PATH` env variable to point the root of the folder containing the tutorial asset files. 
 
 Finally, run the `warehouse_simulation_script.py` script with the desired backend flag.
 
