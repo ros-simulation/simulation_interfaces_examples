@@ -1,26 +1,32 @@
 # Simulation Interfaces Examples
 
+This repository contains useful resources for the [ROS simulation interfaces](https://github.com/ros-simulation/simulation_interfaces)..
+
+## RViz plugin
+
+Manually test your interfaces & the simulation with [RViz plugin](https://github.com/RobotecAI/q_simulation_interfaces).
+
 ## Sample script
 
-This repository contains the example script using standardized simulation interfaces powering different simulation backends. The script implements the following scenario:
+This repository contains an example script using standardized simulation interfaces powering different simulation backends. The script implements the following scenario:
 1. Initialize simulation
-    1.1. Load world (only if supported)
-    1.2. Spawn and despawn an object
-    1.3. Spawn two robots and multiple static objects
-2. Start the simulation
-    2.1. Play and pause simulation
-    2.2. Move some objects
-    2.3. Step simulation
-3. Loop the simulation
-   3.1. Query the entity state of a robot
-   3.2. Send target goals to a robot and move it around
-   3.3. Move the robot once it had reached a certain pose
-   3.4. Move the robotic arm to simulate pick and place
-4. Terminate the simulation (unload the world if supported)
+   - Load world (only if supported)
+   - Spawn and despawn an object
+   - Spawn two robots and multiple static objects
+3. Start the simulation
+    - Play and pause simulation
+    - Move some objects
+    - Step simulation
+4. Loop the simulation
+   - Query the entity state of a robot
+   - Send target goals to a robot and move it around
+   - Move the robot once it had reached a certain pose
+   - Move the robotic arm to simulate pick and place
+6. Terminate the simulation (unload the world if supported)
 
 The goal of this script is to demonstrate how to use the standardized simulation interfaces to control different simulation backends. Multiple parameters, such as robot speed, target poses, etc. are hardcoded for simplicity.
 
-## Running the script
+### Running the script
 
 Run the simulator (Gazebo, Isaac Sim, or O3DE) and make sure the simulation interfaces are properly installed and sourced. 
 Next, run the `warehouse_simulation_script.py` script with the desired backend flag.
@@ -36,16 +42,27 @@ E.g. for Isaac Sim run:
 python3 warehouse_simulation_script.py --sim-backend isaacsim
 ```
 
-## Resources for simulation interfaces standard
-See [the standard](https://github.com/ros-simulation/simulation_interfaces).
+## Cloud simulation tutorial
 
-### UI & RViz2 plugin 
-This plugin will allow you to conveniently, manually test your interfaces & the simulation:
-https://github.com/RobotecAI/q_simulation_interfaces
+To setup Gazebo, Isaac Sim or O3DE in the cloud, refer to this helpful [cloud sim tutorial](https://mikelikesrobots.github.io/blog/ec2-spot-sims).
 
-### Worlds
+## Simulation projects and assets
 
-### Robots
+## Projects
+
+Simulation projects showcasing simulation interfaces for three simulators:
+- [Gazebo](https://github.com/iche033/simple_warehouse)
+- [Isaac Sim]
+- [O3DE](https://github.com/RobotecAI/SimulationInterfacesDemo)
+
+## World
+
+The world used in tutorial originates from this open source [NVIDIA asset](https://download.isaacsim.omniverse.nvidia.com/demos/isaacsim-demos-opensource.zip).
+
+## Robots
+
+Dingo and UR10e robots are used in the simulation, originating from their description packages.
+
 
 ## Other resources
 ROSCon 2025 talk introducing the standard and resources
