@@ -29,7 +29,9 @@ The goal of this script is to demonstrate how to use the standardized simulation
 ### Running the script
 
 Run the simulator (Gazebo, Isaac Sim, or O3DE) and make sure the simulation interfaces are properly installed and sourced. 
-Next, run the `warehouse_simulation_script.py` script with the desired backend flag.
+Next, set the `DEMO_ASSET_PATH` env variable to point the root of the folder containing the tutorial asset files. 
+
+Finally, run the `warehouse_simulation_script.py` script with the desired backend flag.
 
 | Simulator | flag                     |
 | --------- | ------------------------ |
@@ -39,6 +41,7 @@ Next, run the `warehouse_simulation_script.py` script with the desired backend f
 
 E.g. for Isaac Sim run:
 ```shell
+export DEMO_ASSET_PATH=<path/to/the/asset/folder/root>
 python3 warehouse_simulation_script.py --sim-backend isaacsim
 ```
 
@@ -52,7 +55,7 @@ To setup Gazebo, Isaac Sim or O3DE in the cloud, refer to this helpful [cloud si
 
 Simulation projects showcasing simulation interfaces for three simulators:
 - [Gazebo](https://github.com/iche033/simple_warehouse)
-- [Isaac Sim]
+- [Isaac Sim Demo Asset download] (https://download.isaacsim.omniverse.nvidia.com/demos/isaacsim-demos-opensource.zip)
 - [O3DE](https://github.com/RobotecAI/SimulationInterfacesDemo)
 
 ## World
